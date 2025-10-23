@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rob Codes - Infrastructure Developer & Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Rob<span class="highlight">Codes</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Building Digital <span class="highlight">Infrastructure</span></h1>
+                <p class="hero-subtitle">Civil Engineer turned Full-Stack Developer, specializing in infrastructure management systems and smart transportation solutions.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="viewProjectsBtn">View My Work</button>
+                    <button class="btn btn-secondary" id="contactBtn">Get In Touch</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Highway Bridge Infrastructure" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Bridging the gap between engineering and technology</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>With a background in civil engineering and a passion for coding, I specialize in creating digital solutions for infrastructure challenges. My unique perspective allows me to understand both the technical requirements of engineering projects and the possibilities that modern web technologies offer.</p>
+                    <p>I focus on developing applications that help engineers, planners, and construction teams work more efficiently, from project management systems to real-time monitoring dashboards.</p>
+                    <div class="skills">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">AutoCAD API</span>
+                            <span class="skill-tag">GIS</span>
+                            <span class="skill-tag">Civil 3D</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>5+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3</h3>
+                        <p>Major Highways</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Highway Projects</h2>
+                <p class="section-subtitle">Major infrastructure developments I've contributed to</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="1__-2c1GJADtvudbgplzIedw.png" alt="Interstate 95 Expansion">
+                    </div>
+                    <div class="project-content">
+                        <h3>Interstate 95 Expansion</h3>
+                        <p>Led the development of a comprehensive project management system for the I-95 corridor expansion, featuring real-time progress tracking, resource allocation, and environmental impact monitoring.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <button class="project-btn" data-project="i95">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Highway 101 Smart Bridge">
+                    </div>
+                    <div class="project-content">
+                        <h3>Highway 101 Smart Bridge</h3>
+                        <p>Designed and implemented IoT sensors and monitoring dashboard for the new Highway 101 bridge crossing, providing real-time structural health monitoring and traffic flow optimization.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">Dashboard</span>
+                        </div>
+                        <button class="project-btn" data-project="h101">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Route 66 Modernization">
+                    </div>
+                    <div class="project-content">
+                        <h3>Route 66 Modernization</h3>
+                        <p>Created a mobile-first application for construction crews working on the historic Route 66 modernization project, streamlining daily reports, safety checks, and quality control processes.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">PWA</span>
+                        </div>
+                        <button class="project-btn" data-project="r66">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Build Something Together</h2>
+                <p class="section-subtitle">Ready to discuss your next infrastructure project?</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>rob@robcodes.dev</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>San Francisco, CA</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3>Rob<span class="highlight">Codes</span></h3>
+                    <p>Building the future of infrastructure, one line of code at a time.</p>
+                </div>
+                <div class="footer-right">
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rob Codes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
