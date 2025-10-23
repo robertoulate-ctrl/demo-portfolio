@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Rob Codes — Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Rob Codes: building clean routes through complexity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Rob Codes</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="icon-button" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="site-main" data-image-filename="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg">
+    <section class="hero container">
+      <div class="hero-copy">
+        <h1>Rob Codes</h1>
+        <p id="tagline">Loading tagline…</p>
+        <div class="hero-actions">
+          <button id="greetButton" class="button primary">Say hi</button>
+          <a href="#projects" class="button">View projects</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img id="heroImage" src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Black and white sketch of crossing highways and a bridge" />
+        <figcaption class="visually-hidden">Black and white illustration of crossing highways, bridge, and roads.</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>About</h2>
+      <p id="aboutText">Loading about…</p>
+      <div id="keywordChips" class="chips"></div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card" data-project="interchange">
+          <h3 class="project-title">Three-Way Interchange</h3>
+          <p class="project-desc">A tri-level crossing focused on smooth flow and safety.</p>
+          <button class="button subtle learn-more" data-project="interchange">Learn more</button>
+        </article>
+        <article class="project-card" data-project="bridge">
+          <h3 class="project-title">Bridge Connector</h3>
+          <p class="project-desc">A reliable connector that bridges critical gaps.</p>
+          <button class="button subtle learn-more" data-project="bridge">Learn more</button>
+        </article>
+        <article class="project-card" data-project="roadmap">
+          <h3 class="project-title">Roadway Mapper</h3>
+          <p class="project-desc">End-to-end route mapping with clear wayfinding.</p>
+          <button class="button subtle learn-more" data-project="roadmap">Learn more</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <p>Have a project in mind? <a href="mailto:hello@robcodes.dev">Email me</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Rob Codes. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
