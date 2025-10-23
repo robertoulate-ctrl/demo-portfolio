@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rob Codes — Portfolio</title>
+    <meta name="description" content="Rob Codes portfolio: projects, image-powered insights, and contact." />
+    <link rel="preload" href="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header container">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">RC</div>
+        <a class="brand-name" href="#top">Rob Codes</a>
+      </div>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#insights">Insights</a>
+        <a href="#about">About</a>
+        <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container" id="top">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="accent">Rob Codes</span>.</h1>
+          <p>I build clean, accessible, and fast web experiences — from elegant UIs to handy little product utilities.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#projects">View Projects</a>
+            <button id="generateInsights" class="btn btn-secondary">Generate insights from image</button>
+          </div>
+          <p class="micro">This uses on-page OCR to read the Tuckman infographic and summarize key points.</p>
+        </div>
+        <div class="hero-media">
+          <img class="hero-image" src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Black and white sketch of highways and bridge" />
+        </div>
+      </section>
+
+      <section class="container" id="insights">
+        <h2>Auto‑generated insights</h2>
+        <div class="insights-wrap">
+          <aside class="insights-image">
+            <figure>
+              <img src="1__-2c1GJADtvudbgplzIedw.png" alt="Tuckman model infographic in Spanish" />
+              <figcaption class="micro">Source: "Modelo de Tuckman" infographic (Spanish)</figcaption>
+            </figure>
+          </aside>
+          <div class="insights-content">
+            <div id="insightsStatus" class="status">Click the button above to extract and summarize the image text.</div>
+            <div id="insightsResult" class="insights-result hidden" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container" id="projects">
+        <h2>Featured highway projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-media">
+              <img src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Concept sketch of a highway over a river" style="object-position:center 30%;"/>
+            </div>
+            <div class="card-body">
+              <h3>Riverbend Overpass</h3>
+              <p>A minimalist bridge concept emphasizing fluid curves and structural clarity for predictable driving lines.</p>
+              <ul class="meta">
+                <li>Span: ~1.8 km</li>
+                <li>2x3 lanes, shoulder-friendly</li>
+                <li>Adaptive night lighting</li>
+              </ul>
+              <button class="btn btn-small project-more" data-target="proj1">Details</button>
+              <div id="proj1" class="details hidden">
+                Designed for smooth approach grades with high-contrast lane markings and simplified signage to cut cognitive load.
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Interchange sketch with sweeping ramps" style="object-position:center 60%;"/>
+            </div>
+            <div class="card-body">
+              <h3>Skyline Interchange</h3>
+              <p>Multi‑level interchange concept with generous merging radii and driver‑first sight lines.</p>
+              <ul class="meta">
+                <li>4 levels, 8 connectors</li>
+                <li>Parallel entrance ramps</li>
+                <li>Wayfinding‑centric layout</li>
+              </ul>
+              <button class="btn btn-small project-more" data-target="proj2">Details</button>
+              <div id="proj2" class="details hidden">
+                Modeled on real traffic patterns to reduce weaving; ramp meter ready with dedicated bus bypass.
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="highway-crossing-bridge-road-graphic-black-white-landscape-sketch-illustration-vector-2C84W9D.jpg" alt="Coastal highway sketch" style="object-position:center 0%;"/>
+            </div>
+            <div class="card-body">
+              <h3>Coastal Loop Highway</h3>
+              <p>Seaside ring‑road concept prioritizing resilience and views, with wildlife‑friendly crossings.</p>
+              <ul class="meta">
+                <li>Wave‑resistant embankments</li>
+                <li>Pull‑offs every 5 km</li>
+                <li>Stormwater bioswales</li>
+              </ul>
+              <button class="btn btn-small project-more" data-target="proj3">Details</button>
+              <div id="proj3" class="details hidden">
+                Elevated segments protect dunes; textured barriers minimize glare and wind shear for high‑profile vehicles.
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container" id="about">
+        <h2>About</h2>
+        <p>I'm Rob — a full‑stack developer who loves human‑centered design, crisp UI systems, and useful little automations. I tinker with accessibility, performance, and DX so teams can deliver faster with fewer footguns.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>© <span id="year"></span> Rob Codes · <a href="mailto:hello@robcodes.dev">hello@robcodes.dev</a></p>
+    </footer>
+
+    <!-- OCR library for image text extraction -->
+    <script defer src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+    <script defer src="./script.js"></script>
+  </body>
+</html>
